@@ -329,6 +329,30 @@ section{padding:40px 0}
 .crow.wide .map{font-family:'Cairo',sans-serif;font-weight:600;font-size:13px;color:var(--gold);text-align:start}
 .crow.wide .map:hover{text-decoration:underline}
 
+/* map */
+.map-card{position:relative;margin-top:12px;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;background:var(--card);isolation:isolate}
+.map-canvas{height:260px;width:100%;background:#0b0b0e}
+.map-canvas .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.88) contrast(.95) saturate(.72) sepia(.22)}
+.map-canvas .leaflet-container{background:#0b0b0e;font-family:inherit}
+.map-canvas .leaflet-control-attribution{background:rgba(8,8,10,.78);color:var(--muted);font-size:10px;
+  padding:2px 6px;border-radius:6px 0 0 0;margin:0}
+.map-canvas .leaflet-control-attribution a{color:var(--gold-soft)}
+.map-canvas .leaflet-bar a{background:var(--card-2);color:var(--gold);border-color:var(--line)}
+.map-canvas .leaflet-bar a:hover{background:#1b1b22}
+.map-pin{background:none;border:0}
+.map-open{position:absolute;z-index:600;inset-block-end:12px;inset-inline-start:12px;
+  display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:999px;
+  background:var(--gold);color:#141414;font-family:'Cairo',sans-serif;font-weight:800;font-size:13px;
+  text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.5)}
+.map-open:hover{background:var(--gold-soft)}
+.map-fallback{position:absolute;inset:0;z-index:500;display:flex;align-items:center;justify-content:center;
+  gap:8px;font-family:'Cairo',sans-serif;font-weight:700;font-size:14px;color:var(--gold);
+  background:repeating-linear-gradient(45deg,#0b0b0e,#0b0b0e 10px,#0e0e12 10px,#0e0e12 20px);
+  text-decoration:none;text-align:center;padding:0 18px}
+.map-card.is-live .map-fallback{display:none}
+.map-card:not(.is-live) .map-open{display:none}
+
 /* footer */
 footer{border-top:1px solid var(--line-soft);padding:26px 0 34px;background:var(--bg-2)}
 .foot{display:grid;gap:6px;justify-items:center;text-align:center}
@@ -735,6 +759,12 @@ html[lang="en"] .strip-track{animation-name:slide-ltr}
         <span class="k">اسم صاحب الشغل</span>
         <span class="v">مودي</span>
       </div>
+    </div>
+
+    <div class="map-card" id="map-card">
+      <div class="map-canvas" id="map" role="region" aria-label="موقع الصالون على الخريطة"></div>
+      <a class="map-fallback" href="https://www.google.com/maps/search/?api=1&query=25.702199%2C32.632795" target="_blank" rel="noopener"><span data-t="contact.mapText">افتح الموقع على الخريطة ↗</span></a>
+      <a class="map-open" href="https://www.google.com/maps/search/?api=1&query=25.702199%2C32.632795" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg><span data-t="contact.mapText">افتح الموقع على الخريطة ↗</span></a>
     </div>
 
     <div class="hero-actions solo" style="margin-top:16px">

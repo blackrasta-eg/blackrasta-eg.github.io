@@ -29,7 +29,11 @@
   }
   function telLink(c) { return 'tel:+' + c.phone.intl; }
   function mapLink(c) {
-    return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(c.contact.mapQuery);
+    var lat = c.contact && c.contact.lat, lng = c.contact && c.contact.lng;
+    var q = (typeof lat === 'number' && typeof lng === 'number' && isFinite(lat) && isFinite(lng))
+      ? (lat + ',' + lng)
+      : c.contact.mapQuery;
+    return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
   }
 
   var TPL = {
@@ -57,10 +61,7 @@
       var v = r.kind === 'whatsapp'
         ? '<span class="v"><a href="' + waLink(c) + '">' + esc(r.value) + '</a></span>'
         : '<span class="v">' + esc(r.value) + '</span>';
-      var map = r.kind === 'address'
-        ? '<a class="map" href="' + mapLink(c) + '" target="_blank" rel="noopener">' + esc(c.contact.mapText) + '</a>'
-        : '';
-      return '<div class="crow' + (r.wide ? ' wide' : '') + '"><span class="k">' + esc(r.label) + '</span>' + v + map + '</div>';
+      return '<div class="crow' + (r.wide ? ' wide' : '') + '"><span class="k">' + esc(r.label) + '</span>' + v + '</div>';
     }
   };
 
@@ -121,8 +122,67 @@
     var stripEl = document.querySelector('.strip');
     if (stripEl) stripEl.setAttribute('aria-label', c.types.title);
 
+    // the map's tap target follows the same coordinates as the pin
+    var ml = mapLink(c);
+    var mlNodes = document.querySelectorAll('.map-open, .map-fallback');
+    for (var mi = 0; mi < mlNodes.length; mi++) mlNodes[mi].setAttribute('href', ml);
+    initMap(c);
+
     root.lang = lang;
     root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  }
+
+  var mapStarted = false;
+  function initMap(c) {
+    if (mapStarted) return;
+    var host = document.getElementById('map');
+    var card = document.getElementById('map-card');
+    if (!host || !card) return;
+    var lat = Number(c.contact.lat), lng = Number(c.contact.lng);
+    if (!isFinite(lat) || !isFinite(lng)) return;
+    mapStarted = true;
+
+    function boot() {
+      loadLeaflet(function (ok) {
+        if (!ok || !window.L) return;   // the plain link underneath stays usable
+        var map = L.map(host, { scrollWheelZoom: false }).setView([lat, lng], 16);
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          maxZoom: 19,
+          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
+        }).addTo(map);
+        var pin = '<svg viewBox="0 0 24 34" width="30" height="42" aria-hidden="true">' +
+          '<path d="M12 1C6 1 1.5 5.6 1.5 11.4 1.5 19 12 33 12 33s10.5-14 10.5-21.6C22.5 5.6 18 1 12 1Z" fill="#d9b45b" stroke="#08080a" stroke-width="1.6"/>' +
+          '<circle cx="12" cy="11.4" r="3.6" fill="#08080a"/></svg>';
+        L.marker([lat, lng], {
+          icon: L.divIcon({ className: 'map-pin', html: pin, iconSize: [30, 42], iconAnchor: [15, 42] }),
+          title: 'Black Rasta', keyboard: false
+        }).addTo(map);
+        card.classList.add('is-live');
+      });
+    }
+
+    // nothing loads until the contact section is close to the screen
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        for (var i = 0; i < entries.length; i++) {
+          if (entries[i].isIntersecting) { io.disconnect(); boot(); return; }
+        }
+      }, { rootMargin: '300px' });
+      io.observe(host);
+    } else boot();
+  }
+
+  function loadLeaflet(cb) {
+    if (window.L) return cb(true);
+    var css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = 'vendor/leaflet/leaflet.css';
+    document.head.appendChild(css);
+    var s = document.createElement('script');
+    s.src = 'vendor/leaflet/leaflet.js';
+    s.onload = function () { cb(!!window.L); };
+    s.onerror = function () { cb(false); };
+    document.head.appendChild(s);
   }
 
   function load(which) {

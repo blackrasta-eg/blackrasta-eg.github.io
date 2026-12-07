@@ -245,6 +245,8 @@
     "cta": "Send a WhatsApp message",
     "mapText": "Open in Google Maps ↗",
     "mapQuery": "Al-Gezira Garden St, Geziret El-Ramla, West Luxor Corniche, Luxor",
+    "lat": 25.702199,
+    "lng": 32.632795,
     "rows": [
       {
         "label": "WhatsApp",
