@@ -173,6 +173,7 @@ content:
           - { name: intro, label: Paragraph, type: text }
           - { name: cta, label: WhatsApp button, type: string }
           - { name: mapText, label: Map link text, type: string }
+          - { name: mapOpen, label: Short label on the map button, type: string }
           - { name: mapQuery, label: Address used for the map link, type: text }
           - { name: lat, label: Map latitude, type: number }
           - { name: lng, label: Map longitude, type: number }
