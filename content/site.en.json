@@ -1,0 +1,293 @@
+{
+  "brand": {
+    "name": "Black Rasta",
+    "latin": "DREADLOCKS & RASTA",
+    "mark": "BR"
+  },
+  "meta": {
+    "title": "Black Rasta — Dreadlocks & rasta in Luxor",
+    "description": "Black Rasta: dreadlock installation, retwists and rasta with Moody in Luxor and Hurghada, for men, women and children, house calls too. Booking on WhatsApp."
+  },
+  "phone": {
+    "display": "01024856718",
+    "intl": "201024856718"
+  },
+  "whatsapp": {
+    "message": "Hello, I'd like to book a dreadlocks appointment at Black Rasta."
+  },
+  "topbar": {
+    "cta": "Book now"
+  },
+  "hero": {
+    "eyebrow": "DREADS • RASTA • BRAIDS",
+    "title1": "Dreads & rasta",
+    "title2": "done properly.",
+    "sub": "New dreadlocks, retwists and neat rasta with Moody — for men, women and children, Egyptians and visitors. He can also come to your place.",
+    "cta1": "Book on WhatsApp",
+    "cta2": "Call",
+    "tags": [
+      "Men",
+      "Women",
+      "Kids"
+    ],
+    "cue": "Scroll down"
+  },
+  "experience": {
+    "number": "8+",
+    "label": "years doing dreadlocks and rasta"
+  },
+  "services": {
+    "label": "SERVICES",
+    "title": "What we do",
+    "intro": "Every service has its own timing. Prices start from 600 EGP and depend on length and thickness, so we agree the price before we start.",
+    "items": [
+      {
+        "title": "New dreadlocks",
+        "body": "Locks from the first session, in different sizes, and a neat look that lasts."
+      },
+      {
+        "title": "Retwist",
+        "body": "Roots tightened and the shape refreshed, without starting over."
+      },
+      {
+        "title": "Classic rasta",
+        "body": "The classic rasta look, neat from roots to ends."
+      },
+      {
+        "title": "Kids' braids",
+        "body": "A calm session for children, in a style they like and their parents are happy with."
+      },
+      {
+        "title": "Repair & strengthen",
+        "body": "If your locks thinned out or broke, we rebuild them and strengthen the roots."
+      },
+      {
+        "title": "Scalp care",
+        "body": "Cleaning and moisturising for the scalp before or after a session."
+      }
+    ]
+  },
+  "price": {
+    "label": "PRICES",
+    "prefix": "From",
+    "amount": "600 EGP",
+    "note": "The price depends on length and thickness"
+  },
+  "houseCall": {
+    "title": "Can't come to us? We come to you",
+    "body": "Moody works in the salon, and he also comes to your place, anywhere. Message us on WhatsApp with the area and the time; the price depends on the distance."
+  },
+  "types": {
+    "label": "TYPES",
+    "title": "Dreadlock & rasta types",
+    "intro": "Every type: its name, one line about it, and a photo. Open the group you want.",
+    "credit": "Illustrative photos from Pexels, free licence for commercial use.",
+    "photoSoon": "Photo soon",
+    "groups": [
+      {
+        "title": "Dreadlock types",
+        "count": "10",
+        "hint": "Tap to see the types",
+        "intro": "10 dreadlock types, from installation and retwists to repair and wicks. Illustrative photos; our own work will be here soon.",
+        "items": [
+          {
+            "name": "Traditional locs",
+            "term": "",
+            "line": "Medium-sized locks with hand-rolled roots, the clearest classic look.",
+            "photo": "img/types/traditional.jpg",
+            "alt": "A man with medium traditional locs, illustrative photo"
+          },
+          {
+            "name": "Freeform",
+            "term": "",
+            "line": "Forms on its own with no sectioning or rolling: just washing and separating the roots.",
+            "photo": "img/types/freeform.jpg",
+            "alt": "Uneven freeform locks, illustrative photo"
+          },
+          {
+            "name": "Twist and Rip",
+            "term": "",
+            "line": "Two strands twisted and pulled apart so a lock forms from the first session.",
+            "photo": "img/types/twistrip.jpg",
+            "alt": "Twisted strands forming locks, illustrative photo"
+          },
+          {
+            "name": "Crochet",
+            "term": "",
+            "line": "A crochet needle pulls the hair into itself, so the result is instant.",
+            "photo": "",
+            "alt": ""
+          },
+          {
+            "name": "Interlocking",
+            "term": "",
+            "line": "Each lock is pulled through its own root, so the roots stay neat for longer.",
+            "photo": "img/types/interlock.jpg",
+            "alt": "Neat fine locks from the roots, illustrative photo"
+          },
+          {
+            "name": "Sisterlocks",
+            "term": "",
+            "line": "The finest locks (2–3 mm) on a grid parting, done by a certified specialist.",
+            "photo": "img/types/sisterlocks.jpg",
+            "alt": "Very fine locks, illustrative photo"
+          },
+          {
+            "name": "Microlocs",
+            "term": "",
+            "line": "Fine locks like Sisterlocks, without the brand licence.",
+            "photo": "img/types/microlocs.jpg",
+            "alt": "Short fine locks, illustrative photo"
+          },
+          {
+            "name": "Loc extensions",
+            "term": "",
+            "line": "Natural or synthetic loc hair crocheted into yours: length and thickness right away.",
+            "photo": "img/types/extensions.jpg",
+            "alt": "Locks with added extension hair, illustrative photo"
+          },
+          {
+            "name": "Wicks",
+            "term": "",
+            "line": "The thickest type: heavy ropes, made with a rubber band method or by joining old locks.",
+            "photo": "img/types/wicks.jpg",
+            "alt": "Thick wick locks, illustrative photo"
+          },
+          {
+            "name": "Braidlocs",
+            "term": "",
+            "line": "Braids first, then they lock on their own. Good for softer hair.",
+            "photo": "",
+            "alt": ""
+          }
+        ]
+      },
+      {
+        "title": "Rasta types",
+        "count": "7",
+        "hint": "Tap to see the types",
+        "intro": "7 rasta types, from classic to updos and colour. Illustrative photos; our own work will be here soon.",
+        "items": [
+          {
+            "name": "Classic rasta",
+            "term": "",
+            "line": "Long free-hanging locks that are never tied, the best-known rasta look.",
+            "photo": "img/types/rasta-classic.jpg",
+            "alt": "Long loose rasta, illustrative photo"
+          },
+          {
+            "name": "Thick rasta ropes",
+            "term": "",
+            "line": "Finger-width locks from wide partings; they get heavy with length.",
+            "photo": "img/types/rasta-thick.jpg",
+            "alt": "Thick rasta ropes, illustrative photo"
+          },
+          {
+            "name": "Waist-length rasta",
+            "term": "",
+            "line": "The same locks with no cut for years, down to the waist.",
+            "photo": "img/types/rasta-long.jpg",
+            "alt": "Waist-length rasta, illustrative photo"
+          },
+          {
+            "name": "Ponytail & half-up",
+            "term": "",
+            "line": "Gathered at the top with the rest loose behind; works at any length.",
+            "photo": "img/types/rasta-pony.jpg",
+            "alt": "Rasta tied in a ponytail, illustrative photo"
+          },
+          {
+            "name": "Rasta updo",
+            "term": "",
+            "line": "Gathered, twisted and pinned on the scalp; a neat look for occasions.",
+            "photo": "img/types/rasta-updo.jpg",
+            "alt": "Rasta in an updo, illustrative photo"
+          },
+          {
+            "name": "Coloured / two-tone",
+            "term": "",
+            "line": "One full colour or two tones: lighter ends with natural roots, like an ombré.",
+            "photo": "img/types/rasta-color.jpg",
+            "alt": "Coloured rasta, illustrative photo"
+          },
+          {
+            "name": "Rasta twists",
+            "term": "",
+            "line": "Two or more locks twisted around each other like a rope or cable.",
+            "photo": "img/types/rasta-twist.jpg",
+            "alt": "Twisted rasta, illustrative photo"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "label": "HOW TO BOOK",
+    "title": "Three steps, that's it",
+    "items": [
+      {
+        "title": "Send a message",
+        "body": "Message us on WhatsApp and tell us what you want."
+      },
+      {
+        "title": "Pick the style",
+        "body": "We send you styles and agree the length and the price."
+      },
+      {
+        "title": "Come at your time",
+        "body": "At the salon or at your place, whichever you prefer."
+      }
+    ]
+  },
+  "contact": {
+    "label": "BOOKING & CONTACT",
+    "title": "Get in touch",
+    "intro": "The fastest way to book is a WhatsApp message. Send your name, the service you want and the time that suits you.",
+    "cta": "Send a WhatsApp message",
+    "mapText": "Open in Google Maps ↗",
+    "mapQuery": "Al-Gezira Garden St, Geziret El-Ramla, West Luxor Corniche, Luxor",
+    "rows": [
+      {
+        "label": "WhatsApp",
+        "value": "01024856718",
+        "kind": "whatsapp",
+        "wide": false
+      },
+      {
+        "label": "Salon",
+        "value": "Al-Gezira Garden St, Geziret El-Ramla, West Luxor Corniche, Luxor",
+        "kind": "address",
+        "wide": true
+      },
+      {
+        "label": "We work in",
+        "value": "Luxor and Hurghada",
+        "kind": "text",
+        "wide": false
+      },
+      {
+        "label": "Hours",
+        "value": "Every day, times agreed on WhatsApp",
+        "kind": "text",
+        "wide": true
+      },
+      {
+        "label": "House calls",
+        "value": "He comes to your place, anywhere",
+        "kind": "text",
+        "wide": false
+      },
+      {
+        "label": "Owner",
+        "value": "Moody",
+        "kind": "text",
+        "wide": false
+      }
+    ]
+  },
+  "footer": {
+    "name": "Black Rasta",
+    "latin": "BLACK RASTA",
+    "rights": "© 2026 — All rights reserved"
+  }
+}

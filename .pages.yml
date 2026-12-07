@@ -1,0 +1,201 @@
+# Pages CMS — https://pagescms.org
+# Editors see a form; every save is a commit to content/site.<lang>.json.
+# The page reads those files directly (site.js), so there is no build step.
+
+i18n:
+  default: ar
+  locales:
+    - code: ar
+      label: العربية
+    - code: en
+      label: English
+
+media:
+  input: img/types
+  output: img/types
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: site
+    label: Site content
+    type: file
+    path: content/site.json
+    operations: false
+    i18n:
+      scheme: files
+      path:
+        type: filename
+        position: suffix
+        default: explicit
+    fields:
+      - name: brand
+        label: Brand
+        type: object
+        fields:
+          - { name: name, label: Shop name, type: string }
+          - { name: latin, label: Latin name under it, type: string }
+          - { name: mark, label: Logo monogram (one or two letters), type: string }
+
+      - name: meta
+        label: Browser tab and search
+        type: object
+        fields:
+          - { name: title, label: Page title, type: string }
+          - { name: description, label: Description, type: text }
+
+      - name: phone
+        label: Phone and links
+        type: object
+        fields:
+          - { name: display, label: Number shown on the page, type: string }
+          - name: intl
+            label: Number used in links (country code, no +)
+            type: string
+            description: "Example for Egypt: 201024856718. Every WhatsApp and call link is built from this one field."
+
+      - name: whatsapp
+        label: WhatsApp
+        type: object
+        fields:
+          - { name: message, label: Message that opens pre-filled, type: text }
+
+      - name: topbar
+        label: Top bar
+        type: object
+        fields:
+          - { name: cta, label: Button, type: string }
+
+      - name: hero
+        label: Hero
+        type: object
+        fields:
+          - { name: eyebrow, label: Small line above the headline, type: string }
+          - { name: title1, label: Headline first line, type: string }
+          - { name: title2, label: Headline second line (gold), type: string }
+          - { name: sub, label: Paragraph under the headline, type: text }
+          - { name: cta1, label: WhatsApp button, type: string }
+          - { name: cta2, label: Call button, type: string }
+          - name: tags
+            label: Tags under the buttons
+            type: string
+            list: true
+          - { name: cue, label: Scroll hint, type: string }
+
+      - name: experience
+        label: Experience line
+        type: object
+        fields:
+          - { name: number, label: Number (for example 8+), type: string }
+          - { name: label, label: Text next to it, type: string }
+
+      - name: services
+        label: Services
+        type: object
+        fields:
+          - { name: label, label: Small label, type: string }
+          - { name: title, label: Heading, type: string }
+          - { name: intro, label: Paragraph, type: text }
+          - name: items
+            label: Service cards
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Name, type: string }
+              - { name: body, label: One line, type: text }
+
+      - name: price
+        label: Price band
+        type: object
+        fields:
+          - { name: label, label: Small label, type: string }
+          - { name: prefix, label: Text before the amount, type: string }
+          - { name: amount, label: Amount (gold), type: string }
+          - { name: note, label: Line under it, type: string }
+
+      - name: houseCall
+        label: House call banner
+        type: object
+        fields:
+          - { name: title, label: Heading, type: string }
+          - { name: body, label: Paragraph, type: text }
+
+      - name: types
+        label: Hair types
+        type: object
+        fields:
+          - { name: label, label: Small label, type: string }
+          - { name: title, label: Heading, type: string }
+          - { name: intro, label: Paragraph, type: text }
+          - { name: credit, label: Photo credit line, type: string }
+          - { name: photoSoon, label: Text on a card with no photo, type: string }
+          - name: groups
+            label: Groups
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Group name, type: string }
+              - { name: count, label: Number on the button, type: string }
+              - { name: hint, label: Hint next to the button, type: string }
+              - { name: intro, label: Paragraph inside the group, type: text }
+              - name: items
+                label: Types in this group
+                type: object
+                list: true
+                fields:
+                  - { name: name, label: Name, type: string }
+                  - { name: term, label: Second name in English (optional), type: string }
+                  - { name: line, label: One line about it, type: text }
+                  - { name: photo, label: Photo, type: image }
+                  - { name: alt, label: Photo description for screen readers, type: string }
+
+      - name: steps
+        label: How to book
+        type: object
+        fields:
+          - { name: label, label: Small label, type: string }
+          - { name: title, label: Heading, type: string }
+          - name: items
+            label: Steps
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Step name, type: string }
+              - { name: body, label: One line, type: text }
+
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - { name: label, label: Small label, type: string }
+          - { name: title, label: Heading, type: string }
+          - { name: intro, label: Paragraph, type: text }
+          - { name: cta, label: WhatsApp button, type: string }
+          - { name: mapText, label: Map link text, type: string }
+          - { name: mapQuery, label: Address used for the map link, type: text }
+          - name: rows
+            label: Contact rows
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: value, label: Value, type: string }
+              - name: kind
+                label: Row type
+                type: select
+                options:
+                  values:
+                    - { value: text, label: Plain text }
+                    - { value: whatsapp, label: WhatsApp number (becomes a link) }
+                    - { value: address, label: Address (adds the map link) }
+              - { name: wide, label: Full width row, type: boolean }
+
+      - name: footer
+        label: Footer
+        type: object
+        fields:
+          - { name: name, label: Shop name, type: string }
+          - { name: latin, label: Latin name, type: string }
+          - { name: rights, label: Rights line, type: string }

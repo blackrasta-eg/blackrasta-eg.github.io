@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بلاك راستا — دريد وراستا</title>
+<meta name="description" content="بلاك راستا: تركيب دريد وإعادة شد وراستا مع مودي في الأقصر والغردقة، للرجالة والستات والأطفال، وفي بيتك كمان. الحجز على واتساب.">
+<meta name="theme-color" content="#08080a">
+<meta name="robots" content="noindex, nofollow">
+<meta name="googlebot" content="noindex, nofollow">
+<meta property="og:title" content="بلاك راستا — دريد وراستا">
+<meta property="og:description" content="تركيب دريد وإعادة شد وراستا مع مودي، للرجالة والستات والأطفال، وفي بيتك كمان.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2308080a'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23d9b45b' stroke-width='1.6'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23d9b45b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&family=Almarai:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   بلاك راستا — one-page site (single file, no build step)
+   Placeholders are marked with class "ph" (dashed gold).
+   Full placeholder list is at the bottom of this file.
+   ============================================================ */
+:root{
+  --bg:#08080a;
+  --bg-2:#0c0c10;
+  --card:#111116;
+  --card-2:#15151b;
+  --gold:#d9b45b;
+  --gold-soft:#e8cf94;
+  --gold-deep:#a8802c;
+  --ink:#f6f1e6;
+  --muted:#a9a294;
+  --line:rgba(217,180,91,.20);
+  --line-soft:rgba(217,180,91,.10);
+  --radius:16px;
+  --max:1080px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:'Almarai',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-size:16px;
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.display{font-family:'Cairo','Almarai',sans-serif;line-height:1.3;margin:0}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+
+/* --- shell --- */
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  font-size:11.5px;letter-spacing:.24em;color:var(--gold);
+  text-transform:uppercase;padding:0;
+}
+.eyebrow .dot{width:6px;height:6px;transform:rotate(45deg);background:var(--gold)}
+.gold-text{
+  background:linear-gradient(180deg,#f9e7b4 0%,var(--gold) 52%,var(--gold-deep) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);border:0;margin:0}
+
+/* placeholder marker */
+.ph{
+  display:inline-block;
+  border:1px dashed rgba(217,180,91,.65);
+  border-radius:7px;
+  padding:0 8px;
+  color:var(--gold-soft);
+  background:rgba(217,180,91,.06);
+  font-size:.86em;
+  line-height:1.6;
+  white-space:nowrap;
+}
+
+/* --- top bar --- */
+.top{
+  position:relative;
+  border-bottom:1px solid var(--line-soft);
+  background:
+    radial-gradient(120% 140% at 50% -40%,rgba(217,180,91,.13),transparent 62%),
+    var(--bg);
+}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand-mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:50%;
+  border:1px solid var(--gold);
+  display:grid;place-items:center;
+  background:radial-gradient(circle at 30% 25%,rgba(217,180,91,.35),transparent 60%);
+  font-family:'Cairo',sans-serif;font-weight:900;font-size:15px;color:var(--gold);
+}
+.brand-txt{min-width:0}
+.brand-name{font-family:'Cairo',sans-serif;font-weight:800;font-size:16px;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand-latin{font-size:10px;letter-spacing:.28em;color:var(--muted);text-transform:uppercase;line-height:1.2}
+.top-cta{
+  display:none;
+  font-family:'Cairo',sans-serif;font-weight:800;font-size:14px;
+  padding:9px 18px;border-radius:999px;
+  color:#151004;
+  background:linear-gradient(180deg,#f6e0a3,var(--gold));
+  box-shadow:0 6px 22px rgba(217,180,91,.22);
+}
+
+/* --- hero --- */
+.hero{position:relative;overflow:hidden;padding:32px 0 40px}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Cpath d='M0 36 L36 0' stroke='%23d9b45b' stroke-opacity='0.16' stroke-width='1'/%3E%3C/svg%3E");
+  opacity:.55;pointer-events:none;
+  -webkit-mask-image:radial-gradient(90% 70% at 50% 0%,#000,transparent 78%);
+  mask-image:radial-gradient(90% 70% at 50% 0%,#000,transparent 78%);
+}
+.hero-in{position:relative;display:grid;gap:24px}
+.hero-copy{display:grid;gap:16px;justify-items:start}
+.hero h1{font-size:clamp(38px,11.5vw,74px);font-weight:900;letter-spacing:-.02em;line-height:1.12}
+.hero h1 .l2{display:block}
+.hero-sub{color:var(--muted);font-size:16.5px;max-width:36ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{
+  font-size:12.5px;color:var(--gold-soft);
+  border:1px solid var(--line);border-radius:999px;padding:5px 12px;
+  background:rgba(217,180,91,.04);
+}
+.hero-actions{display:grid;grid-template-columns:1.25fr 1fr;gap:10px;width:100%;max-width:460px}
+.hero-actions.solo{grid-template-columns:1fr;max-width:360px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:52px;padding:0 14px;border-radius:14px;
+  font-family:'Cairo',sans-serif;font-weight:800;font-size:14.5px;text-align:center;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-gold{color:#171104;background:linear-gradient(180deg,#f7e3ab,var(--gold) 60%,#c9a248);box-shadow:0 10px 30px rgba(217,180,91,.22)}
+.btn-ghost{color:var(--gold-soft);border-color:var(--line);background:rgba(217,180,91,.04)}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.btn svg{width:18px;height:18px;flex:0 0 18px}
+
+/* ornament */
+.orn{display:none}
+.orn-ring{
+  width:min(76vw,250px);aspect-ratio:1;border-radius:50%;
+  border:1px solid var(--line);
+  display:grid;place-items:center;
+  background:radial-gradient(circle at 50% 42%,rgba(217,180,91,.18),transparent 62%);
+}
+.orn-ring::before{
+  content:"";position:absolute;width:min(58vw,182px);aspect-ratio:1;border-radius:50%;
+  border:1px dashed rgba(217,180,91,.42);
+  animation:spin 34s linear infinite;
+}
+.orn-word{
+  font-family:'Cairo',sans-serif;font-weight:900;
+  font-size:clamp(20px,5.6vw,28px);letter-spacing:.02em;text-align:center;line-height:1.3;
+}
+.orn-word small{display:block;font-size:10.5px;letter-spacing:.3em;color:var(--muted);font-family:'Almarai',sans-serif;font-weight:400;margin-top:6px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.orn-ring::before{animation:none}}
+
+/* scroll cue */
+.scroll-cue{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:26px;
+  font-size:10.5px;letter-spacing:.3em;color:var(--muted);text-transform:uppercase}
+.scroll-cue svg{width:14px;height:14px;color:var(--gold)}
+
+/* --- marquee --- */
+.strip{border-top:1px solid var(--gold-deep);border-bottom:1px solid var(--gold-deep);
+  background:linear-gradient(180deg,#f0d68e,#d9b45b 62%,#c9a248);overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.strip-track{display:flex;width:max-content;will-change:transform;animation:slide 55s linear infinite}
+.strip-track span{
+  display:inline-flex;align-items:center;gap:14px;
+  padding:11px 18px;font-size:12.5px;letter-spacing:.1em;color:#171104;
+  font-family:'Cairo',sans-serif;font-weight:800;white-space:nowrap;
+}
+.strip-track span::after{content:"";width:5px;height:5px;transform:rotate(45deg);background:#171104;opacity:.6}
+@keyframes slide{from{transform:translate3d(0,0,0)}to{transform:translate3d(50%,0,0)}}
+@media (prefers-reduced-motion:reduce){.strip-track{animation:none}}
+
+/* --- sections --- */
+section{padding:40px 0}
+.sec-head{display:grid;gap:10px;margin-bottom:22px;justify-items:start}
+.sec-head h2{font-size:clamp(27px,7.6vw,46px);font-weight:900;letter-spacing:-.02em;line-height:1.15}
+.sec-head p{color:var(--muted);font-size:15px;max-width:48ch}
+
+/* services */
+.cards{display:grid;gap:12px}
+.card{
+  border:1px solid var(--line-soft);border-radius:var(--radius);
+  background:linear-gradient(180deg,var(--card-2),var(--card));
+  padding:18px 16px;
+  display:grid;gap:8px;
+  transition:border-color .2s ease,transform .2s ease;
+}
+.card:hover{border-color:var(--line);transform:translateY(-2px)}
+.card-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.card h3{font-size:17.5px;font-weight:800}
+.card p{color:var(--muted);font-size:14.5px;line-height:1.75}
+.card .price{font-size:13px;color:var(--gold-soft);font-family:'Cairo',sans-serif;font-weight:600;flex:0 0 auto}
+
+/* price band */
+.priceband{
+  display:grid;gap:2px;justify-items:start;
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 18px;margin-bottom:14px;
+  background:
+    radial-gradient(120% 160% at 100% 0%,rgba(217,180,91,.16),transparent 62%),
+    linear-gradient(180deg,var(--card-2),var(--card));
+}
+.priceband-k{font-size:11.5px;letter-spacing:.18em;color:var(--muted)}
+.priceband-v{font-family:'Cairo',sans-serif;font-weight:900;font-size:clamp(20px,5.4vw,26px);color:var(--gold-soft)}
+.priceband-v b{color:var(--gold);font-weight:900}
+.priceband-n{font-size:13px;color:var(--muted)}
+
+/* house call banner */
+.home{
+  margin-top:14px;border-radius:var(--radius);padding:20px 18px;
+  border:1px solid var(--line);
+  background:
+    radial-gradient(120% 140% at 100% 0%,rgba(217,180,91,.16),transparent 60%),
+    linear-gradient(180deg,var(--card-2),var(--card));
+  display:grid;gap:8px;
+}
+.home h3{font-size:18px;font-weight:800;color:var(--gold-soft)}
+.home p{color:var(--muted);font-size:14.5px}
+
+/* gallery */
+.gal-group{display:grid;gap:10px;margin-bottom:26px}
+.gal-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
+.gal-head h3{font-size:clamp(18px,5vw,22px);font-weight:800;color:var(--gold-soft)}
+.gal-note{font-size:12px;color:var(--muted)}
+.credit{font-size:11.5px;color:#6f6a60;line-height:1.7;margin-top:4px}
+.typecards{display:grid;gap:10px}
+.typecard{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:start;
+  padding:10px;border:1px solid var(--line-soft);border-radius:14px;
+  background:linear-gradient(180deg,var(--card-2),var(--card))}
+.tc-img{width:84px;height:105px;border-radius:10px;overflow:hidden;background:#0d0d11;
+  border:1px solid var(--line-soft);display:grid;place-items:center}
+.tc-img img{width:100%;height:100%;object-fit:cover;display:block}
+.tc-img.empty{border-style:dashed;border-color:rgba(217,180,91,.4)}
+.tc-img.empty span{font-size:10.5px;line-height:1.4;color:var(--gold-soft);text-align:center;padding:6px}
+.tc-body{min-width:0}
+.tc-body h4{font-family:'Cairo',sans-serif;font-weight:800;font-size:15px;margin:2px 0 4px;line-height:1.5}
+.term{color:var(--gold-deep);font-size:11.5px;font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.tc-body p{color:var(--muted);font-size:13px;line-height:1.65}
+/* accordion (native details/summary, no JavaScript) */
+.acc{
+  border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:12px;
+  background:
+    radial-gradient(120% 160% at 100% 0%,rgba(217,180,91,.13),transparent 62%),
+    linear-gradient(180deg,var(--card-2),var(--card));
+}
+.acc summary{
+  display:flex;align-items:center;gap:10px;padding:15px 16px;min-height:60px;
+  cursor:pointer;list-style:none;
+}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary:focus-visible{outline:2px solid var(--gold);outline-offset:-3px}
+.acc-t{display:flex;align-items:center;gap:8px;font-family:'Cairo',sans-serif;font-weight:800;font-size:17px;color:var(--gold-soft)}
+.acc-n{font-size:12.5px;font-weight:800;color:#171104;border-radius:999px;padding:1px 9px;
+  background:linear-gradient(180deg,#f6e0a3,var(--gold))}
+.acc-hint{margin-inline-start:auto;font-size:11.5px;color:var(--muted);white-space:nowrap}
+.acc-ico{width:30px;height:30px;flex:0 0 30px;border-radius:50%;border:1px solid var(--line);
+  display:grid;place-items:center;color:var(--gold);font-size:18px;line-height:1;transition:transform .2s ease}
+.acc[open] .acc-ico{transform:rotate(45deg)}
+.acc-body{padding:0 14px 14px}
+.acc-intro{font-size:12.5px;line-height:1.7;color:var(--muted);margin-bottom:10px;padding:0 2px}
+.credit{font-size:11.5px;color:#6f6a60;line-height:1.7;margin-top:4px}
+.types{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.types li{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start;
+  padding-bottom:12px;border-bottom:1px solid var(--line-soft)}
+.types li:last-child{border-bottom:0;padding-bottom:0}
+.types .n{font-family:'Cairo',sans-serif;font-weight:800;font-size:13px;color:var(--gold);
+  border:1px solid var(--line);border-radius:8px;width:24px;height:24px;display:grid;place-items:center;margin-top:2px}
+.types b{font-family:'Cairo',sans-serif;font-weight:700;font-size:15.5px}
+.types .term{color:var(--gold-deep);font-size:11.5px;letter-spacing:.02em;white-space:nowrap}
+.types p{color:var(--muted);font-size:13.5px;line-height:1.7;margin-top:2px}
+
+/* steps */
+.steps{display:grid;gap:14px}
+.step{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.step-n{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  border:1px solid var(--line);color:var(--gold);
+  font-family:'Cairo',sans-serif;font-weight:900;font-size:17px;
+  background:rgba(217,180,91,.06);
+}
+.step h3{font-size:16.5px;font-weight:800;margin-bottom:2px}
+.step p{color:var(--muted);font-size:14.5px}
+
+/* english */
+.en{
+  direction:ltr;text-align:left;
+  border:1px solid var(--line-soft);border-radius:var(--radius);
+  background:linear-gradient(180deg,var(--card-2),var(--card));
+  padding:22px 18px;display:grid;gap:12px;
+  font-family:'Almarai',system-ui,sans-serif;
+}
+.en .kicker{font-size:11.5px;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
+.en h2{font-family:'Cairo',sans-serif;font-size:clamp(21px,5.6vw,27px);font-weight:900;direction:ltr}
+.en p{color:var(--muted);font-size:14.5px;line-height:1.8}
+.en ul{margin:0;padding-left:18px;color:var(--ink);font-size:14.5px;line-height:1.9}
+.en li::marker{color:var(--gold-deep)}
+.en .btn{max-width:340px}
+
+/* contact */
+.contact{display:grid;gap:10px}
+.crow{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  border:1px solid var(--line-soft);border-radius:14px;background:var(--card);
+  padding:14px 16px;
+}
+.crow .k{font-size:13px;color:var(--muted);flex:0 0 auto}
+.crow .v{font-family:'Cairo',sans-serif;font-weight:700;font-size:14.5px;text-align:end;min-width:0}
+.crow .v a{color:var(--gold-soft)}
+.crow .v a:hover{text-decoration:underline}
+.crow.wide{flex-direction:column;align-items:stretch;gap:6px}
+.crow.wide .v{text-align:start;line-height:1.8;font-size:15px}
+.crow.wide .map{font-family:'Cairo',sans-serif;font-weight:600;font-size:13px;color:var(--gold);text-align:start}
+.crow.wide .map:hover{text-decoration:underline}
+
+/* footer */
+footer{border-top:1px solid var(--line-soft);padding:26px 0 34px;background:var(--bg-2)}
+.foot{display:grid;gap:6px;justify-items:center;text-align:center}
+.foot .name{font-family:'Cairo',sans-serif;font-weight:800;color:var(--gold-soft)}
+.foot .latin{font-size:10.5px;letter-spacing:.28em;color:var(--muted);text-transform:uppercase}
+.foot small{color:#6f6a60;font-size:12px}
+
+
+/* --- language toggle --- */
+.langbtn{
+  position:fixed;right:14px;bottom:14px;z-index:80;
+  min-height:44px;padding:0 15px;border-radius:999px;
+  display:inline-flex;align-items:center;gap:7px;
+  font-family:'Cairo',sans-serif;font-weight:800;font-size:12.5px;letter-spacing:.06em;
+  color:var(--gold-soft);background:rgba(12,12,16,.92);
+  border:1px solid var(--line);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  box-shadow:0 8px 24px rgba(0,0,0,.45);cursor:pointer;
+}
+.langbtn::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);flex:0 0 7px}
+.langbtn:hover{border-color:var(--gold);color:var(--ink)}
+.langbtn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+html[lang="en"] body{font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif}
+html[lang="en"] .hero-sub{line-height:1.75}
+html[lang="en"] .brand-mark{font-size:12px;letter-spacing:.04em}
+html[lang="en"] .orn-word{font-size:clamp(17px,4.4vw,23px);letter-spacing:.01em}
+html[lang="en"] footer .latin{display:none}
+html[lang="en"] .strip-track{animation-name:slide-ltr}
+@keyframes slide-ltr{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@media (prefers-reduced-motion:reduce){html[lang="en"] .strip-track{animation:none}}
+@media (min-width:760px){.langbtn{right:22px;bottom:22px}}
+
+/* --- experience stat --- */
+.statbar{border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);background:var(--bg-2)}
+.statbar-in{display:flex;align-items:baseline;justify-content:center;gap:10px;padding:16px 20px;text-align:center}
+.stat-n{font-family:'Cairo',sans-serif;font-weight:900;font-size:30px;line-height:1;color:var(--gold);letter-spacing:-.01em}
+.stat-t{font-size:13.5px;color:var(--muted);line-height:1.5}
+@media (min-width:760px){
+  .statbar-in{gap:14px;padding:20px}
+  .stat-n{font-size:40px}
+  .stat-t{font-size:15px}
+}
+
+/* --- desktop --- */
+@media (min-width:760px){
+  body{font-size:17px}
+  .top-cta{display:inline-flex}
+  .hero{padding:50px 0 58px}
+  .hero-in{grid-template-columns:1.15fr .85fr;align-items:center;gap:36px}
+  .orn{position:relative;display:grid;place-items:center;min-height:190px}
+  .hero-sub{font-size:18px;max-width:42ch}
+  .hero-actions{max-width:520px}
+  .btn{font-size:15.5px;padding:0 22px}
+  .cards{grid-template-columns:repeat(2,1fr);gap:14px}
+  .home{padding:26px 24px}
+  .typecards{grid-template-columns:repeat(2,1fr);gap:12px}
+  .typecard{grid-template-columns:96px 1fr}
+  .tc-img{width:96px;height:120px}
+  .steps{grid-template-columns:repeat(3,1fr);gap:20px}
+  .step{grid-template-columns:1fr;gap:10px}
+  .contact{grid-template-columns:repeat(2,1fr)}
+  section{padding:58px 0}
+}
+@media (min-width:1000px){
+  .cards{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= top bar ================= -->
+<header class="top">
+  <div class="wrap top-in">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true" data-t="brand.mark">ب</div>
+      <div class="brand-txt">
+        <div class="brand-name" data-t="brand.name">بلاك راستا</div>
+        <div class="brand-latin" data-t="brand.latin">Black Rasta</div>
+      </div>
+    </div>
+    <a class="top-cta" href="https://wa.me/201024856718?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D8%AF%D8%B1%D9%8A%D8%AF%20%D9%81%D9%8A%20%D8%A8%D9%84%D8%A7%D9%83%20%D8%B1%D8%A7%D8%B3%D8%AA%D8%A7" data-t="topbar.cta">احجز ميعاد</a>
+  </div>
+</header>
+
+<!-- ================= hero ================= -->
+<div class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="eyebrow"><span class="dot"></span> <span data-t="hero.eyebrow">دريد • راستا • ضفائر</span></span>
+      <h1><span data-t="hero.title1">دريد وراستا</span><span class="l2 gold-text" data-t="hero.title2">على أصولها.</span></h1>
+      <p class="hero-sub" data-t="hero.sub">تركيب دريد، إعادة شد، وراستا مظبوطة مع مودي — للرجالة والستات والأطفال، ومصريين وأجانب. وممكن كمان نجيلك البيت.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="https://wa.me/201024856718?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D8%AF%D8%B1%D9%8A%D8%AF%20%D9%81%D9%8A%20%D8%A8%D9%84%D8%A7%D9%83%20%D8%B1%D8%A7%D8%B3%D8%AA%D8%A7">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.9.53 3.68 1.46 5.2L2 22l5.1-1.6a9.8 9.8 0 0 0 4.94 1.33h.01c5.43 0 9.84-4.4 9.84-9.84S17.47 2 12.04 2Zm0 17.98h-.01a8.2 8.2 0 0 1-4.17-1.14l-.3-.18-3.02.95.96-2.95-.2-.31a8.13 8.13 0 0 1-1.25-4.35c0-4.5 3.66-8.16 8.17-8.16 2.18 0 4.23.85 5.77 2.39a8.1 8.1 0 0 1 2.39 5.78c0 4.5-3.67 8.16-8.16 8.16Zm4.48-6.1c-.25-.13-1.45-.72-1.68-.8-.22-.08-.39-.13-.55.13-.16.24-.63.8-.77.96-.14.16-.28.18-.53.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.16.04-.31-.02-.43-.06-.13-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.42.06-.64.31-.22.25-.84.82-.84 2 0 1.18.86 2.32.98 2.48.13.16 1.69 2.58 4.1 3.62.57.25 1.02.4 1.37.51.58.18 1.1.16 1.52.1.46-.07 1.45-.6 1.66-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.47-.29Z"/></svg>
+          <span class="lbl" data-t="hero.cta1">احجز على واتساب</span>
+        </a>
+        <a class="btn btn-ghost" href="tel:+201024856718" data-t="hero.cta2">اتصل</a>
+      </div>
+
+      <div class="hero-tags" data-list="hero.tags">
+        <span class="tag">رجالة</span>
+        <span class="tag">ستات</span>
+        <span class="tag">أطفال</span>
+      </div>
+    </div>
+
+    <div class="orn" aria-hidden="true">
+      <div class="orn-ring">
+        <div class="orn-word"><span data-t="brand.name">بلاك راستا</span><small data-t="brand.latin">BLACK RASTA</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="scroll-cue" aria-hidden="true">
+      <span data-t="hero.cue">انزل تحت</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+  </div>
+</div>
+
+<!-- ================= strip ================= -->
+<div class="strip" aria-label="أنواع الدريد والراستا">
+  <div class="strip-track" data-list="marquee">
+    <span>دريد تقليدي</span><span>فري فورم</span><span>تويست آند ريب</span><span>كروشيه</span><span>إنترلوك</span><span>سيسترلوكس</span><span>مايكرو لوكس</span><span>لوكس إكستنشن</span><span>ويكس</span><span>برايدلوكس</span><span>راستا كلاسيك</span><span>حبال راستا</span><span>راستا لوسط الجسم</span><span>بوني تيل</span><span>أب-دو</span><span>بلون أو درجتين</span><span>راستا ملفوفة</span><span>دريد تقليدي</span><span>فري فورم</span><span>تويست آند ريب</span><span>كروشيه</span><span>إنترلوك</span><span>سيسترلوكس</span><span>مايكرو لوكس</span><span>لوكس إكستنشن</span><span>ويكس</span><span>برايدلوكس</span><span>راستا كلاسيك</span><span>حبال راستا</span><span>راستا لوسط الجسم</span><span>بوني تيل</span><span>أب-دو</span><span>بلون أو درجتين</span><span>راستا ملفوفة</span>
+  </div>
+</div>
+
+<!-- ================= experience ================= -->
+<div class="statbar">
+  <div class="wrap statbar-in">
+    <span class="stat-n" dir="ltr" data-t="experience.number">٨+</span>
+    <span class="stat-t" data-t="experience.label">سنين في الدريد والراستا</span>
+  </div>
+</div>
+
+<!-- ================= services ================= -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span class="dot"></span> <span data-t="services.label">الخدمات</span></span>
+      <h2 data-t="services.title">بنعمل إيه بالظبط</h2>
+      <p data-t="services.intro">كل خدمة ليها وقتها. الأسعار بتبدأ من ٦٠٠ جنيه، والسعر بيختلف حسب الطول والكثافة، فبنحدده قبل ما نبدأ.</p>
+    </div>
+
+    <div class="priceband">
+      <div class="priceband-k" data-t="price.label">الأسعار</div>
+      <div class="priceband-v"><span data-t="price.prefix">تبدأ من</span> <b data-t="price.amount">٦٠٠ جنيه</b></div>
+      <div class="priceband-n" data-t="price.note">والسعر بيختلف حسب الطول والكثافة</div>
+    </div>
+
+    <div class="cards" data-list="services.items">
+      <article class="card">
+        <div class="card-top"><h3>تركيب دريد</h3></div>
+        <p>دريد من أول مرة، مقاسات مختلفة، وشكل نضيف بيدوم.</p>
+      </article>
+      <article class="card">
+        <div class="card-top"><h3>إعادة شد</h3></div>
+        <p>شد الجذور وتجديد الشكل من غير ما نبدأ من الصفر.</p>
+      </article>
+      <article class="card">
+        <div class="card-top"><h3>راستا كلاسيك</h3></div>
+        <p>شكل الراستا المعروف، مرتب ومظبوط من الجذور للأطراف.</p>
+      </article>
+      <article class="card">
+        <div class="card-top"><h3>ضفائر أطفال</h3></div>
+        <p>جلسة هادية للأطفال، بشكل بيحبوه وأهلهم مرتاحين.</p>
+      </article>
+      <article class="card">
+        <div class="card-top"><h3>تصليح وتقوية</h3></div>
+        <p>لو الدريد خف أو اتقطع، بنرجعه تاني ونقوّي الجذور.</p>
+      </article>
+      <article class="card">
+        <div class="card-top"><h3>عناية بالفروة</h3></div>
+        <p>تنضيف وترطيب للفروة قبل أو بعد التركيب.</p>
+      </article>
+    </div>
+
+    <div class="home">
+      <h3 data-t="houseCall.title">مش قادر تيجي؟ بنجيلك البيت</h3>
+      <p data-t="houseCall.body">مودي بيشتغل في الصالون، وكمان بيجي لحد عندك في البيت في أي مكان. كلّمنا على واتساب وحدد المنطقة والميعاد، والسعر بيختلف حسب المكان.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- ================= types ================= -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span class="dot"></span> <span data-t="types.label">الأنواع</span></span>
+      <h2 data-t="types.title">أنواع الدريد والراستا</h2>
+      <p data-t="types.intro">بنجيب كل نوع: اسمه، سطر بيشرحه، وصورة بتوريه. افتح المجموعة اللي تهمك.</p>
+    </div>
+
+    <details class="acc" id="dread-types" data-group="0">
+      <summary>
+        <span class="acc-t"><span data-t="title">أنواع الدريد</span> <span class="acc-n" data-t="count">١٠</span></span>
+        <span class="acc-hint" data-t="hint">اضغط تشوف الأنواع</span>
+        <span class="acc-ico" aria-hidden="true">+</span>
+      </summary>
+      <div class="acc-body">
+        <p class="acc-intro" data-t="intro">١٠ أنواع دريد، من التركيب وإعادة الشد للتصليح والويكس. الصور توضيحية، وصور شغلنا الحقيقي هتتحط قريب.</p>
+        <div class="typecards" data-list="items">
+      <article class="typecard">
+        <div class="tc-img"><img src="img/types/traditional.jpg" alt="راجل بدريد متوسط ملفوف — صورة توضيحية" width="400" height="500" loading="lazy" decoding="async"></div>
+        <div class="tc-body">
+          <h4>دريد تقليدي <span class="term">Traditional locs</span></h4>
+          <p>دريد بمقاس متوسط وجذور ملفوفة باليد، أوضح شكل كلاسيكي.</p>
+        </div>
+      </article>
+      <article class="typecard">
+        <div class="tc-img"><img src="img/types/freeform.jpg" alt="دريد حر غير منتظم — صورة توضيحية" width="400" height="500" loading="lazy" decoding="async"></div>
+        <div class="tc-body">
+          <h4>فري فورم <span class="term">Freeform</span></h4>
+          <p>بيكوّن نفسه لوحده من غير تقسيم ولا لف: غسيل وفصل الجذور بس.</p>
+        </div>
+      </article>
+      <article class="typecard">
+        <div class="tc-img"><img src="img/types/twistrip.jpg" alt="دريد مفيّش وعقد من أول مرة — صورة توضيحية" width="400" height="500" loading="lazy" decoding="async"></div>
+        <div class="tc-body">
+          <h4>تويست آند ريب <span class="term">Twist and Rip</span></h4>
+          <p>خصلتين بيتلفّوا وبيتفكّكوا عشان تتكوّن عقدة من أول مرة.</p>
+        </div>
+      </article>
+      <article class="typecard">
+        <div class="tc-img empty"><span>صورة قريب</span></div>
+        <div class="tc-body">
+          <h4>كروشيه <span class="term">Crochet</span></h4>
+          <p>إبرة كروشيه بتدخّل الشعر في نفسه، فالنتيجة فورية من أول قعدة.</p>
+        </div>
+      </article>
+      <article class="typecard">
+        <div class="tc-img"><img src="img/types/interlock.jpg" alt="دريد رفيع منظم من الجذور — صورة توضيحية" width="400" height="500" loading="lazy" decoding="async"></div>
+        <div class="tc-body">
+          <h4>إنترلوك <span class="term">Interlocking</span></h4>
+          <p>الدريد بيتشدّ من جذره لنفسه، فالجذور تفضل مرتبة مدة أطول.</p>
+        </div>
+      </article>
+      <article class="typecard">
+        <div class="tc-img"><img src="img/types/sisterlocks.jpg" alt="دريد رفيع جدًا — صورة توضيحية" width="400" height="500" loading="lazy" decoding="async"></div>
+        <div class="tc-body">
+          <h4>سيسترلوكس <span class="term">Sisterlocks</span></h4>
+          <p>أرفع دريد (٢–٣ مم) على تقسيم شبكي، وبيتعمل عند متخصص معتمد.</p>
+        </div>
+      </article>
+      <article class="typecard">
+        <div class="tc-img"><img src="img/types/microlocs.jpg" alt="دريد رفيع قصير — صورة توضيحية" width="400" height="500" loading="lazy" decoding="async"></div>
+        <div class="tc-body">
+          <h4>مايكرو لوكس <span class="term">Microlocs</span></h4>
+          <p>دريد رفيع زي السيسترلوكس بس من غير ترخيص العلامة.</p>
+        </div>
+      </article>
+      <article class="typecard">
+        <div class="tc-img"><img src="img/types/extensions.jpg" alt="دريد مضاف عليه شعر — صورة توضيحية" width="400" height="500" loading="lazy" decoding="async"></div>
+        <div class="tc-body">
+          <h4>لوكس إكستنشن <span class="term">Loc extensions</span></h4>
+          <p>شعر دريد طبيعي أو صناعي بيتكروشّيه في شعرك: طول وتخانة على طول.</p>
+        </div>
+      </article>
+      <article class="typecard">
+        <div class="tc-img"><img src="img/types/wicks.jpg" alt="حبال دريد تخينة — صورة توضيحية" width="400" height="500" loading="lazy" decoding="async"></div>
+        <div class="tc-body">
+          <h4>ويكس <span class="term">Wicks</span></h4>
+          <p>أتخن نوع: حبال تخينة، بيتعمل باستيك مطاطي أو بدمج دريد قديم.</p>
+        </div>
+      </article>
+      <article class="typecard">
+        <div class="tc-img empty"><span>صورة قريب</span></div>
+        <div class="tc-body">
+          <h4>برايدلوكس <span class="term">Braidlocs</span></h4>
+          <p>الضفيرة هي الأساس وبعدها بيتقفل لوحده، ومناسب للشعر الناعم.</p>
+        </div>
+      </article>
+        </div>
+      </div>
+    </details>
+
+    <details class="acc" id="rasta-types" data-group="1">
+      <summary>
+        <span class="acc-t"><span data-t="title">أنواع الراستا</span> <span class="acc-n" data-t="count">٧</span></span>
+        <span class="acc-hint" data-t="hint">اضغط تشوف الأنواع</span>
+        <span class="acc-ico" aria-hidden="true">+</span>
+      </summary>
+      <div class="acc-body">
+        <p class="acc-intro" data-t="intro">٧ أنواع راستا، من الكلاسيك للأب-دو والألوان. الصور توضيحية، وصور شغلنا الحقيقي هتتحط قريب.</p>
+        <div class="typecards" data-list="items">
+      <article class="typecard">
+        <div class="tc-img"><img src="img/types/rasta-classic.jpg" alt="راستا طويلة سايبة — صورة توضيحية" width="400" height="500" loading="lazy" decoding="async"></div>
+        <div class="tc-body">
+          <h4>راستا كلاسيك <span class="term">Classic rasta</span></h4>
+          <p>الدريد الحر الطويل اللي مبيتربطش، الصورة الأشهر للراستا.</p>
+        </div>
+      </article>
+      <article class="typecard">
+        <div class="tc-img"><img src="img/types/rasta-thick.jpg" alt="حبل راستا تخين — صورة توضيحية" width="400" height="500" loading="lazy" decoding="async"></div>
+        <div class="tc-body">
+          <h4>حبال راستا تخينة <span class="term">Thick rasta ropes</span></h4>
+          <p>دريد بعرض الصباع من تقسيمات واسعة، وبيبقى تقيل مع الطول.</p>
+        </div>
+      </article>
+      <article class="typecard">
+        <div class="tc-img"><img src="img/types/rasta-long.jpg" alt="راستا طويلة لتحت الركبة — صورة توضيحية" width="400" height="500" loading="lazy" decoding="async"></div>
+        <div class="tc-body">
+          <h4>راستا لوسط الجسم <span class="term">Waist-length rasta</span></h4>
+          <p>نفس الدريد بس من غير قص لسنين، لحد ما يوصل لوسط الجسم.</p>
+        </div>
+      </article>
+      <article class="typecard">
+        <div class="tc-img"><img src="img/types/rasta-pony.jpg" alt="راستا مربوطة من ورا — صورة توضيحية" width="400" height="500" loading="lazy" decoding="async"></div>
+        <div class="tc-body">
+          <h4>راستا بوني تيل ونص لفة <span class="term">Ponytail & half-up</span></h4>
+          <p>بيتلمّ من فوق ويسيب الباقي من ورا، مناسب لكل الأطوال.</p>
+        </div>
+      </article>
+      <article class="typecard">
+        <div class="tc-img"><img src="img/types/rasta-updo.jpg" alt="راستا مرفوعة على الفروة — صورة توضيحية" width="400" height="500" loading="lazy" decoding="async"></div>
+        <div class="tc-body">
+          <h4>راستا أب-دو <span class="term">Rasta updo</span></h4>
+          <p>بيتلمّ ويتلفّ ويتثبت على الفروة، شكل مرتب للمناسبات.</p>
+        </div>
+      </article>
+      <article class="typecard">
+        <div class="tc-img"><img src="img/types/rasta-color.jpg" alt="راستا بلون أحمر — صورة توضيحية" width="400" height="500" loading="lazy" decoding="async"></div>
+        <div class="tc-body">
+          <h4>راستا بلون أو درجتين <span class="term">Coloured / two-tone</span></h4>
+          <p>لون كامل أو درجتين: الأطراف أفتح والجذور طبيعية زي الأومبريه.</p>
+        </div>
+      </article>
+      <article class="typecard">
+        <div class="tc-img"><img src="img/types/rasta-twist.jpg" alt="لفّ الراستا على بعض — صورة توضيحية" width="400" height="500" loading="lazy" decoding="async"></div>
+        <div class="tc-body">
+          <h4>راستا ملفوفة <span class="term">Rasta twists</span></h4>
+          <p>دريدتين أو أكتر بيتلفّوا على بعض بشكل حبل أو كابل.</p>
+        </div>
+      </article>
+        </div>
+      </div>
+    </details>
+
+    <p class="credit" data-t="types.credit">الصور التوضيحية من Pexels، ترخيص مجاني للاستخدام التجاري.</p>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- ================= steps ================= -->
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span class="dot"></span> <span data-t="steps.label">إزاي تحجز</span></span>
+      <h2 data-t="steps.title">تلات خطوات وخلاص</h2>
+    </div>
+    <div class="steps" data-list="steps.items">
+      <div class="step">
+        <div class="step-n">1</div>
+        <div><h3>ابعت رسالة</h3><p>كلمنا على واتساب وقول لنا عايز إيه.</p></div>
+      </div>
+      <div class="step">
+        <div class="step-n">2</div>
+        <div><h3>اختار الموديل</h3><p>نبعتلك أشكال ونحدد الطول والسعر.</p></div>
+      </div>
+      <div class="step">
+        <div class="step-n">3</div>
+        <div><h3>تعالى الميعاد</h3><p>في الصالون أو في بيتك، زي ما تحب.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- ================= contact ================= -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span class="dot"></span> <span data-t="contact.label">الحجز والتواصل</span></span>
+      <h2 data-t="contact.title">كلمنا</h2>
+      <p data-t="contact.intro">أسرع طريقة للحجز هي رسالة واتساب. قول الاسم والخدمة اللي عايزها والوقت المناسب ليك.</p>
+    </div>
+
+    <div class="contact" data-list="contact.rows">
+      <div class="crow">
+        <span class="k">واتساب</span>
+        <span class="v"><a href="https://wa.me/201024856718?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D8%AF%D8%B1%D9%8A%D8%AF%20%D9%81%D9%8A%20%D8%A8%D9%84%D8%A7%D9%83%20%D8%B1%D8%A7%D8%B3%D8%AA%D8%A7">01024856718</a></span>
+      </div>
+      <div class="crow wide">
+        <span class="k">الصالون</span>
+        <span class="v">شارع الجزيرة جاردن - جزيرة الرملة - كورنيش الأقصر الغربي - محافظة الأقصر</span>
+        <a class="map" href="https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%D8%AC%D8%A7%D8%B1%D8%AF%D9%86%20-%20%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D9%85%D9%84%D8%A9%20-%20%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%20-%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1" target="_blank" rel="noopener">افتح الموقع على الخريطة ↗</a>
+      </div>
+      <div class="crow">
+        <span class="k">بنشتغل في</span>
+        <span class="v">الأقصر والغردقة</span>
+      </div>
+      <div class="crow wide">
+        <span class="k">المواعيد</span>
+        <span class="v">يوميًا، والمواعيد بالاتفاق على واتساب</span>
+      </div>
+      <div class="crow">
+        <span class="k">خدمة البيت</span>
+        <span class="v">بيجي لحد البيت في أي مكان</span>
+      </div>
+      <div class="crow">
+        <span class="k">اسم صاحب الشغل</span>
+        <span class="v">مودي</span>
+      </div>
+    </div>
+
+    <div class="hero-actions solo" style="margin-top:16px">
+      <a class="btn btn-gold" href="https://wa.me/201024856718?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D8%AF%D8%B1%D9%8A%D8%AF%20%D9%81%D9%8A%20%D8%A8%D9%84%D8%A7%D9%83%20%D8%B1%D8%A7%D8%B3%D8%AA%D8%A7">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.9.53 3.68 1.46 5.2L2 22l5.1-1.6a9.8 9.8 0 0 0 4.94 1.33h.01c5.43 0 9.84-4.4 9.84-9.84S17.47 2 12.04 2Zm0 17.98h-.01a8.2 8.2 0 0 1-4.17-1.14l-.3-.18-3.02.95.96-2.95-.2-.31a8.13 8.13 0 0 1-1.25-4.35c0-4.5 3.66-8.16 8.17-8.16 2.18 0 4.23.85 5.77 2.39a8.1 8.1 0 0 1 2.39 5.78c0 4.5-3.67 8.16-8.16 8.16Zm4.48-6.1c-.25-.13-1.45-.72-1.68-.8-.22-.08-.39-.13-.55.13-.16.24-.63.8-.77.96-.14.16-.28.18-.53.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.16.04-.31-.02-.43-.06-.13-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.42.06-.64.31-.22.25-.84.82-.84 2 0 1.18.86 2.32.98 2.48.13.16 1.69 2.58 4.1 3.62.57.25 1.02.4 1.37.51.58.18 1.1.16 1.52.1.46-.07 1.45-.6 1.66-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.47-.29Z"/></svg>
+        <span class="lbl" data-t="contact.cta">ابعت رسالة واتساب</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div class="name" data-t="footer.name">بلاك راستا</div>
+    <div class="latin" data-t="footer.latin">BLACK RASTA</div>
+    <small data-t="footer.rights">© 2026 — كل الحقوق محفوظة</small>
+  </div>
+</footer>
+
+<!--
+  NO PLACEHOLDERS LEFT on the page.
+  Gallery photos are Pexels stock stand-ins (licence: free for commercial use, attribution not
+  required). Replace them with Moody's own work when it arrives, and remove the
+  «الصور توضيحية…» line under each gallery group at the same time.
+  Sources (Pexels photo IDs): 2479717, 36808842, 7577051, 4275692, 19483369, 5664578,
+  31099722, 10942626.
+  Filled from his answers: name «بلاك راستا / Black Rasta», owner مودي, WhatsApp 01024856718
+  (+201024856718), house calls anywhere, salon address in Luxor with a map link, starting
+  price 600 EGP (one general line), open every day with booking by agreement on WhatsApp,
+  works in Luxor and Hurghada. No Instagram (he asked for the row to be dropped).
+-->
+
+<noscript><style>.langbtn{display:none!important}</style></noscript>
+<button id="lang" class="langbtn" type="button" aria-label="Switch to English">English</button>
+<script src="site.js" defer></script>
+</body>
+</html>
