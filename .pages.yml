@@ -37,7 +37,6 @@ content:
         fields:
           - { name: name, label: Shop name, type: string }
           - { name: latin, label: Latin name under it, type: string }
-          - { name: mark, label: Logo monogram (one or two letters), type: string }
 
       - name: meta
         label: Browser tab and search
