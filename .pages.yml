@@ -199,5 +199,5 @@ content:
         type: object
         fields:
           - { name: name, label: اسم المحل, type: string }
-          - { name: latin, label: Latin name, type: string }
+          - { name: latin, label: الاسم بالإنجليزي, type: string }
           - { name: rights, label: سطر الحقوق, type: string }
