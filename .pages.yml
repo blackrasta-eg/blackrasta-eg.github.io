@@ -20,7 +20,7 @@ settings:
 
 content:
   - name: site
-    label: Site content
+    label: المحتوى
     type: file
     path: content/site.json
     operations: false
@@ -32,21 +32,21 @@ content:
         default: explicit
     fields:
       - name: brand
-        label: Brand
+        label: اسم المحل
         type: object
         fields:
           - { name: name, label: Shop name, type: string }
           - { name: latin, label: Latin name under it, type: string }
 
       - name: meta
-        label: Browser tab and search
+        label: عنوان الصفحة والوصف
         type: object
         fields:
           - { name: title, label: Page title, type: string }
           - { name: description, label: Description, type: text }
 
       - name: phone
-        label: Phone and links
+        label: التليفون واللينكات
         type: object
         fields:
           - { name: display, label: Number shown on the page, type: string }
@@ -56,19 +56,19 @@ content:
             description: "Example for Egypt: 201024856718. Every WhatsApp and call link is built from this one field."
 
       - name: whatsapp
-        label: WhatsApp
+        label: رسالة الواتساب
         type: object
         fields:
           - { name: message, label: Message that opens pre-filled, type: text }
 
       - name: topbar
-        label: Top bar
+        label: الشريط اللي فوق
         type: object
         fields:
           - { name: cta, label: Button, type: string }
 
       - name: hero
-        label: Hero
+        label: أول الشاشة
         type: object
         fields:
           - { name: eyebrow, label: Small line above the headline, type: string }
@@ -84,14 +84,14 @@ content:
           - { name: cue, label: Scroll hint, type: string }
 
       - name: experience
-        label: Experience line
+        label: سنين الخبرة
         type: object
         fields:
           - { name: number, label: Number (for example 8+), type: string }
           - { name: label, label: Text next to it, type: string }
 
       - name: services
-        label: Services
+        label: الخدمات
         type: object
         fields:
           - { name: label, label: Small label, type: string }
@@ -106,7 +106,7 @@ content:
               - { name: body, label: One line, type: text }
 
       - name: price
-        label: Price band
+        label: الأسعار
         type: object
         fields:
           - { name: label, label: Small label, type: string }
@@ -115,14 +115,14 @@ content:
           - { name: note, label: Line under it, type: string }
 
       - name: houseCall
-        label: House call banner
+        label: الخدمة في البيت
         type: object
         fields:
           - { name: title, label: Heading, type: string }
           - { name: body, label: Paragraph, type: text }
 
       - name: types
-        label: Hair types
+        label: أنواع الدريد والراستا
         type: object
         fields:
           - { name: label, label: Small label, type: string }
@@ -151,7 +151,7 @@ content:
                   - { name: alt, label: Photo description for screen readers, type: string }
 
       - name: steps
-        label: How to book
+        label: طريقة الحجز
         type: object
         fields:
           - { name: label, label: Small label, type: string }
@@ -165,7 +165,7 @@ content:
               - { name: body, label: One line, type: text }
 
       - name: contact
-        label: Contact
+        label: التواصل والعنوان
         type: object
         fields:
           - { name: label, label: Small label, type: string }
@@ -195,7 +195,7 @@ content:
               - { name: wide, label: Full width row, type: boolean }
 
       - name: footer
-        label: Footer
+        label: آخر الصفحة
         type: object
         fields:
           - { name: name, label: Shop name, type: string }
