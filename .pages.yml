@@ -35,169 +35,169 @@ content:
         label: اسم المحل
         type: object
         fields:
-          - { name: name, label: Shop name, type: string }
-          - { name: latin, label: Latin name under it, type: string }
+          - { name: name, label: اسم المحل, type: string }
+          - { name: latin, label: الاسم بالإنجليزي تحته, type: string }
 
       - name: meta
         label: عنوان الصفحة والوصف
         type: object
         fields:
-          - { name: title, label: Page title, type: string }
-          - { name: description, label: Description, type: text }
+          - { name: title, label: عنوان الصفحة, type: string }
+          - { name: description, label: الوصف, type: text }
 
       - name: phone
         label: التليفون واللينكات
         type: object
         fields:
-          - { name: display, label: Number shown on the page, type: string }
+          - { name: display, label: الرقم اللي بيظهر على الصفحة, type: string }
           - name: intl
-            label: Number used in links (country code, no +)
+            label: الرقم اللي بيتبني عليه اللينك (كود الدولة بدون +)
             type: string
-            description: "Example for Egypt: 201024856718. Every WhatsApp and call link is built from this one field."
+            description: "مثال لمصر: 201024856718. كل لينكات الواتساب والاتصال بتتبني من الخانة دي."
 
       - name: whatsapp
         label: رسالة الواتساب
         type: object
         fields:
-          - { name: message, label: Message that opens pre-filled, type: text }
+          - { name: message, label: الرسالة اللي بتتكتب لوحدها, type: text }
 
       - name: topbar
         label: الشريط اللي فوق
         type: object
         fields:
-          - { name: cta, label: Button, type: string }
+          - { name: cta, label: الكلام على الزرار, type: string }
 
       - name: hero
         label: أول الشاشة
         type: object
         fields:
-          - { name: eyebrow, label: Small line above the headline, type: string }
-          - { name: title1, label: Headline first line, type: string }
-          - { name: title2, label: Headline second line (gold), type: string }
-          - { name: sub, label: Paragraph under the headline, type: text }
-          - { name: cta1, label: WhatsApp button, type: string }
-          - { name: cta2, label: Call button, type: string }
+          - { name: eyebrow, label: سطر صغير فوق العنوان, type: string }
+          - { name: title1, label: العنوان - السطر الأول, type: string }
+          - { name: title2, label: العنوان - السطر التاني (دهبي), type: string }
+          - { name: sub, label: الفقرة تحت العنوان, type: text }
+          - { name: cta1, label: زرار الواتساب, type: string }
+          - { name: cta2, label: زرار الاتصال, type: string }
           - name: tags
-            label: Tags under the buttons
+            label: الكلمات تحت الزراير
             type: string
             list: true
-          - { name: cue, label: Scroll hint, type: string }
+          - { name: cue, label: سهم الانزلاق, type: string }
 
       - name: experience
         label: سنين الخبرة
         type: object
         fields:
-          - { name: number, label: Number (for example 8+), type: string }
-          - { name: label, label: Text next to it, type: string }
+          - { name: number, label: الرقم (مثال 8+), type: string }
+          - { name: label, label: الكلام اللي جنبه, type: string }
 
       - name: services
         label: الخدمات
         type: object
         fields:
-          - { name: label, label: Small label, type: string }
-          - { name: title, label: Heading, type: string }
-          - { name: intro, label: Paragraph, type: text }
+          - { name: label, label: اللافتة الصغيرة, type: string }
+          - { name: title, label: العنوان, type: string }
+          - { name: intro, label: الفقرة, type: text }
           - name: items
-            label: Service cards
+            label: كروت الخدمات
             type: object
             list: true
             fields:
-              - { name: title, label: Name, type: string }
-              - { name: body, label: One line, type: text }
+              - { name: title, label: الاسم, type: string }
+              - { name: body, label: سطر واحد, type: text }
 
       - name: price
         label: الأسعار
         type: object
         fields:
-          - { name: label, label: Small label, type: string }
-          - { name: prefix, label: Text before the amount, type: string }
-          - { name: amount, label: Amount (gold), type: string }
-          - { name: note, label: Line under it, type: string }
+          - { name: label, label: اللافتة الصغيرة, type: string }
+          - { name: prefix, label: الكلام قبل السعر, type: string }
+          - { name: amount, label: السعر (دهبي), type: string }
+          - { name: note, label: السطر اللي تحته, type: string }
 
       - name: houseCall
         label: الخدمة في البيت
         type: object
         fields:
-          - { name: title, label: Heading, type: string }
-          - { name: body, label: Paragraph, type: text }
+          - { name: title, label: العنوان, type: string }
+          - { name: body, label: الفقرة, type: text }
 
       - name: types
         label: أنواع الدريد والراستا
         type: object
         fields:
-          - { name: label, label: Small label, type: string }
-          - { name: title, label: Heading, type: string }
-          - { name: intro, label: Paragraph, type: text }
-          - { name: credit, label: Photo credit line, type: string }
-          - { name: photoSoon, label: Text on a card with no photo, type: string }
+          - { name: label, label: اللافتة الصغيرة, type: string }
+          - { name: title, label: العنوان, type: string }
+          - { name: intro, label: الفقرة, type: text }
+          - { name: credit, label: سطر حقوق الصور, type: string }
+          - { name: photoSoon, label: الكلام على كارت من غير صورة, type: string }
           - name: groups
-            label: Groups
+            label: المجموعات
             type: object
             list: true
             fields:
-              - { name: title, label: Group name, type: string }
-              - { name: count, label: Number on the button, type: string }
-              - { name: hint, label: Hint next to the button, type: string }
-              - { name: intro, label: Paragraph inside the group, type: text }
+              - { name: title, label: اسم المجموعة, type: string }
+              - { name: count, label: الرقم على الزرار, type: string }
+              - { name: hint, label: الكلام اللي جنب الزرار, type: string }
+              - { name: intro, label: الفقرة جوه المجموعة, type: text }
               - name: items
-                label: Types in this group
+                label: الأنواع اللي في المجموعة
                 type: object
                 list: true
                 fields:
-                  - { name: name, label: Name, type: string }
-                  - { name: term, label: Second name in English (optional), type: string }
-                  - { name: line, label: One line about it, type: text }
-                  - { name: photo, label: Photo, type: image }
-                  - { name: alt, label: Photo description for screen readers, type: string }
+                  - { name: name, label: الاسم, type: string }
+                  - { name: term, label: الاسم التاني بالإنجليزي (اختياري), type: string }
+                  - { name: line, label: سطر واحد عنه, type: text }
+                  - { name: photo, label: الصورة, type: image }
+                  - { name: alt, label: وصف الصورة (لقارئ الشاشة), type: string }
 
       - name: steps
         label: طريقة الحجز
         type: object
         fields:
-          - { name: label, label: Small label, type: string }
-          - { name: title, label: Heading, type: string }
+          - { name: label, label: اللافتة الصغيرة, type: string }
+          - { name: title, label: العنوان, type: string }
           - name: items
-            label: Steps
+            label: الخطوات
             type: object
             list: true
             fields:
-              - { name: title, label: Step name, type: string }
-              - { name: body, label: One line, type: text }
+              - { name: title, label: اسم الخطوة, type: string }
+              - { name: body, label: سطر واحد, type: text }
 
       - name: contact
         label: التواصل والعنوان
         type: object
         fields:
-          - { name: label, label: Small label, type: string }
-          - { name: title, label: Heading, type: string }
-          - { name: intro, label: Paragraph, type: text }
-          - { name: cta, label: WhatsApp button, type: string }
-          - { name: mapText, label: Map link text, type: string }
-          - { name: mapOpen, label: Short label on the map button, type: string }
-          - { name: mapQuery, label: Address used for the map link, type: text }
-          - { name: lat, label: Map latitude, type: number }
-          - { name: lng, label: Map longitude, type: number }
+          - { name: label, label: اللافتة الصغيرة, type: string }
+          - { name: title, label: العنوان, type: string }
+          - { name: intro, label: الفقرة, type: text }
+          - { name: cta, label: زرار الواتساب, type: string }
+          - { name: mapText, label: كلام لينك الخريطة, type: string }
+          - { name: mapOpen, label: الكلام القصير على زرار الخريطة, type: string }
+          - { name: mapQuery, label: العنوان اللي بيفتح في الخريطة, type: text }
+          - { name: lat, label: خط العرض, type: number }
+          - { name: lng, label: خط الطول, type: number }
           - name: rows
-            label: Contact rows
+            label: صفوف التواصل
             type: object
             list: true
             fields:
-              - { name: label, label: Label, type: string }
-              - { name: value, label: Value, type: string }
+              - { name: label, label: الاسم, type: string }
+              - { name: value, label: القيمة, type: string }
               - name: kind
-                label: Row type
+                label: نوع الصف
                 type: select
                 options:
                   values:
-                    - { value: text, label: Plain text }
-                    - { value: whatsapp, label: WhatsApp number (becomes a link) }
-                    - { value: address, label: Address (adds the map link) }
-              - { name: wide, label: Full width row, type: boolean }
+                    - { value: text, label: كلام عادي }
+                    - { value: whatsapp, label: رقم واتساب (بيتحول للينك) }
+                    - { value: address, label: عنوان (بيضيف لينك الخريطة) }
+              - { name: wide, label: صف بعرض الصفحة, type: boolean }
 
       - name: footer
         label: آخر الصفحة
         type: object
         fields:
-          - { name: name, label: Shop name, type: string }
+          - { name: name, label: اسم المحل, type: string }
           - { name: latin, label: Latin name, type: string }
-          - { name: rights, label: Rights line, type: string }
+          - { name: rights, label: سطر الحقوق, type: string }
